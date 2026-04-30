@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "/absolute/path/to/local/contribute-to-jax-fem"
+    ],
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable",
+    "ask": [
+      "Bash(conda install:*)",
+      "Bash(mamba install:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(git clone:*)"
+    ],
+    "deny": [
+      "Edit(./data/**)",
+      "Edit(/absolute/path/to/local/contribute-to-jax-fem/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)"
+    ]
+  }
+}

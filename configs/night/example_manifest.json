@@ -1,0 +1,26 @@
+{
+  "name": "<TASK_NAME>",
+  "purpose": "<WHY_RUN_THIS_NIGHT_TASK>",
+  "status": "draft",
+  "base_config": "<BASE_CONFIG_PATH>",
+  "variants": [
+    {
+      "name": "<VARIANT_NAME_1>",
+      "overrides": {
+        "<PARAM_1>": "<VALUE_1>"
+      }
+    },
+    {
+      "name": "<VARIANT_NAME_2>",
+      "overrides": {
+        "<PARAM_2>": "<VALUE_2>"
+      }
+    }
+  ],
+  "expected_outputs": [
+    "<OUTPUT_1>",
+    "<OUTPUT_2>"
+  ],
+  "notes": "<OPTIONAL_NOTES>"
+}
+

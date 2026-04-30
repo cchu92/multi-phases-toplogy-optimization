@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Claude Code machine settings
+.claude/settings.json
+.claude/settings.local.json
+
+# Protected raw paper assets
+data/
+
+# Generated outputs
+results/*
+!results/README.md
+result/night_runs/
+
